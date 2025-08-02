@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\url_launcher_windows.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\messages.g.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\system_apis.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\url_launcher_plugin.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\include\url_launcher_windows\url_launcher_windows.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\messages.g.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\system_apis.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\url_launcher_plugin.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\WOYIKE DESTINY\Desktop\fluttersdk\projects\responsive_recipe_book\responsive_recipe_book\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{2206C158-65E1-3065-A01C-981482FCE00E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FC00BAF8-6481-30F7-9A0A-BE8940E600FD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

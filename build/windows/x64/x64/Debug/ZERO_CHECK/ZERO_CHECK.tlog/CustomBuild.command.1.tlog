@@ -1,0 +1,10 @@
+^C:\USERS\WOYIKE DESTINY\DESKTOP\FLUTTERSDK\PROJECTS\RESPONSIVE_RECIPE_BOOK\RESPONSIVE_RECIPE_BOOK\BUILD\WINDOWS\X64\CMAKEFILES\3E667A9B203D9E4D82D082BA33D74D0D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/WOYIKE DESTINY/Desktop/fluttersdk/projects/responsive_recipe_book/responsive_recipe_book/windows" "-BC:/Users/WOYIKE DESTINY/Desktop/fluttersdk/projects/responsive_recipe_book/responsive_recipe_book/build/windows/x64" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/WOYIKE DESTINY/Desktop/fluttersdk/projects/responsive_recipe_book/responsive_recipe_book/build/windows/x64/responsive_recipe_book.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
